@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/
+artifacts/*.joblib
+artifacts/*.json
+reports/figures/*.png
